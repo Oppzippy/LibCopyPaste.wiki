@@ -1,6 +1,6 @@
  # LibCopyPaste
 
-The LibCopyPaste-1.0 API
+Library for enabling users to copy and paste blocks of text
 
  ## Functions
 
